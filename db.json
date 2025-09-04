@@ -1,0 +1,34 @@
+{
+  "Info": [
+    {
+      "id": "5b7b",
+      "name": "anuj",
+      "email": "anuj1@gmail.com",
+      "contact": "194"
+    },
+    {
+      "id": "7a6d",
+      "name": "dinesh",
+      "email": "dinesh@gmail.com",
+      "contact": "394"
+    },
+    {
+      "id": "316d",
+      "name": "dinesh",
+      "email": "dinesh@gmail.com",
+      "contact": "394"
+    },
+    {
+      "id": "91c5",
+      "name": "lovekush",
+      "email": "admin@gmail.com",
+      "contact": "8888888888"
+    },
+    {
+      "id": "9814",
+      "name": "vivek",
+      "email": "virat1@gmail.com",
+      "contact": "90384"
+    }
+  ]
+}
